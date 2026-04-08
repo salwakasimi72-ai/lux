@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hilal Luxury Cars | Agadir</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --gold:#c9a24d;
+  --black:#0f0f0f;
+  --gray:#1c1c1c;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:var(--black);
+  color:#fff;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:#000;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 80px;
+  z-index:1000;
+}
+
+nav h1{color:var(--gold);}
+nav ul{display:flex;gap:25px;list-style:none;}
+nav a{color:#fff;text-decoration:none;}
+nav a:hover{color:var(--gold);}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:url("https://images.unsplash.com/photo-1563720223185-11003d516935");
+  background-size:cover;
+  background-position:center;
+  position:relative;
+  display:flex;
+  align-items:center;
+  padding:80px;
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.65);
+}
+
+.hero-content{
+  position:relative;
+  max-width:600px;
+  animation:fadeUp 1.2s ease;
+}
+
+.hero h2{font-size:50px;}
+.hero span{color:var(--gold);}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(40px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* BUTTON */
+.btn, button{
+  display:inline-block;
+  background:var(--gold);
+  color:#000;
+  padding:14px 32px;
+  font-weight:600;
+  border-radius:30px;
+  border:none;
+  text-decoration:none;
+  cursor:pointer;
+  transition:.4s;
+  position:relative;
+  overflow:hidden;
+}
+
+.btn::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(255,255,255,.2);
+  left:-100%;
+  transition:.4s;
+}
+
+.btn:hover::after{left:0;}
+.btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 30px rgba(201,162,77,.4);
+}
+
+/* SECTIONS */
+section{padding:100px 80px;}
+h3{color:var(--gold);margin-bottom:30px;}
+
+/* SERVICES */
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.service{
+  background:var(--gray);
+  padding:30px;
+  border-radius:15px;
+}
+
+/* FLEET */
+.fleet{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.car{
+  background:var(--gray);
+  border-radius:15px;
+  overflow:hidden;
+  transition:.4s;
+}
+
+.car img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.car h4{
+  color:var(--gold);
+  padding:15px;
+}
+
+.car p{
+  padding:0 15px 20px;
+  color:#ccc;
+}
+
+.car:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 40px rgba(0,0,0,.6);
+}
+
+/* FORM */
+form{
+  max-width:400px;
+  display:grid;
+  gap:15px;
+}
+
+input,select{
+  padding:12px;
+  border-radius:6px;
+  border:none;
+}
+
+/* FOOTER */
+footer{
+  background:#000;
+  padding:40px;
+  text-align:center;
+}
+
+footer a{
+  color:var(--gold);
+  margin:0 10px;
+  text-decoration:none;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  nav{padding:20px;}
+  section{padding:80px 20px;}
+  .hero h2{font-size:34px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h1>HILAL LUXURY CARS</h1>
+  <ul>
+    <li><a href="#about">Société</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#fleet">Flotte</a></li>
+    <li><a href="#reservation">Réservation</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h2>Hilal <span>Luxury</span> Cars</h2>
+    <p>Agence de location de voitures haut de gamme à Agadir</p>
+    <a href="#reservation" class="btn">Réserver Maintenant</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h3>Informations Société</h3>
+<p>DUNS : 952187054</p>
+<p>RC : 60357 – Tribunal Agadir</p>
+<p>ICE : 003552620000038</p>
+<p>Adresse : Magasin N°1935 Hay Farah 3 – Agadir</p>
+<p>Forme : SARL Associé Unique</p>
+<p>Capital : 500 000 DHS</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h3>Nos Services</h3>
+<div class="services">
+  <div class="service">Location courte & longue durée</div>
+  <div class="service">Voitures premium & luxury</div>
+  <div class="service">Business & tourisme</div>
+  <div class="service">Livraison Agadir</div>
+</div>
+</section>
+
+<!-- FLEET -->
+<section id="fleet">
+<h3>Notre Flotte</h3>
+<div class="fleet">
+  <div class="car">
+    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54c">
+    <h4>Mercedes Classe E</h4>
+    <p>Automatique • Luxe</p>
+  </div>
+  <div class="car">
+    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+    <h4>BMW Série 5</h4>
+    <p>Business • Confort</p>
+  </div>
+  <div class="car">
+    <img src="https://images.unsplash.com/photo-1549924231-f129b911e442">
+    <h4>Range Rover</h4>
+    <p>SUV • Premium</p>
+  </div>
+</div>
+</section>
+
+<!-- RESERVATION -->
+<section id="reservation">
+<h3>Réservation</h3>
+
+<form onsubmit="sendForm(event)">
+  <input type="text" placeholder="Nom complet" required>
+  <input type="tel" placeholder="Téléphone" required>
+
+  <select>
+    <option>Mercedes Classe E</option>
+    <option>BMW Série 5</option>
+    <option>Audi A6</option>
+    <option>Range Rover</option>
+  </select>
+
+  <input type="date" required>
+  <input type="date" required>
+
+  <button type="submit">Envoyer</button>
+</form>
+
+<p id="confirm"></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="conditions.html">Conditions Générales</a>
+  <p>© 2026 Hilal Luxury Cars</p>
+</footer>
+
+<script>
+// Confirmation réservation
+function sendForm(e){
+  e.preventDefault();
+  document.getElementById("confirm").innerText =
+  "✅ Réservation envoyée avec succès. Nous vous contacterons bientôt.";
+}
+
+// Scroll animation
+const items = document.querySelectorAll('.car, .service');
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.style.opacity=1;
+      entry.target.style.transform="translateY(0)";
+    }
+  });
+},{threshold:.2});
+
+items.forEach(el=>{
+  el.style.opacity=0;
+  el.style.transform="translateY(40px)";
+  observer.observe(el);
+});
+</script>
+
+</body>
+</html>
