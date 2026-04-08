@@ -1,126 +1,416 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy | Hilal Luxury Cars</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Hilal Luxury Cars</title>
+  <style>
+    :root{
+      --bg-1:#0f172a;
+      --bg-2:#111827;
+      --card:#ffffff;
+      --text:#1f2937;
+      --muted:#6b7280;
+      --line:#e5e7eb;
+      --gold:#d4af37;
+      --gold-dark:#b8921f;
+      --shadow:0 20px 60px rgba(0,0,0,.18);
+      --radius:22px;
+    }
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    *{
+      box-sizing:border-box;
+      margin:0;
+      padding:0;
+    }
 
-<style>
-:root{
-  --gold:#c9a24d;
-  --black:#0f0f0f;
-  --gray:#1c1c1c;
-}
+    body{
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(212,175,55,.18), transparent 25%),
+        radial-gradient(circle at bottom right, rgba(212,175,55,.12), transparent 20%),
+        linear-gradient(135deg, var(--bg-1), var(--bg-2));
+      color:var(--text);
+      min-height:100vh;
+      padding:40px 18px;
+    }
 
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  font-family:'Poppins',sans-serif;
-}
+    .container{
+      max-width:980px;
+      margin:0 auto;
+    }
 
-body{
-  background:var(--black);
-  color:#fff;
-  line-height:1.8;
-}
+    .hero{
+      text-align:center;
+      color:#fff;
+      margin-bottom:28px;
+      animation:fadeDown .8s ease;
+    }
 
-/* HEADER */
-header{
-  background:black;
-  padding:30px;
-  text-align:center;
-  border-bottom:1px solid var(--gold);
-}
+    .badge{
+      display:inline-block;
+      padding:8px 16px;
+      border:1px solid rgba(255,255,255,.18);
+      border-radius:999px;
+      background:rgba(255,255,255,.06);
+      backdrop-filter:blur(10px);
+      color:#f8e7a1;
+      font-size:14px;
+      letter-spacing:.4px;
+      margin-bottom:14px;
+    }
 
-header h1{
-  color:var(--gold);
-}
+    .hero h1{
+      font-size:clamp(28px, 5vw, 46px);
+      font-weight:800;
+      letter-spacing:.4px;
+      margin-bottom:10px;
+    }
 
-/* CONTENT */
-.container{
-  max-width:900px;
-  margin:60px auto;
-  padding:40px;
-  background:var(--gray);
-  border-radius:12px;
-}
+    .hero p{
+      max-width:700px;
+      margin:0 auto;
+      color:rgba(255,255,255,.82);
+      font-size:16px;
+      line-height:1.7;
+    }
 
-.container h2{
-  color:var(--gold);
-  margin-bottom:20px;
-}
+    .card{
+      background:rgba(255,255,255,.97);
+      border:1px solid rgba(255,255,255,.4);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+      animation:fadeUp .9s ease;
+    }
 
-.container p{
-  margin-bottom:15px;
-  color:#ddd;
-}
+    .card-header{
+      background:linear-gradient(135deg, #111827, #1f2937);
+      color:#fff;
+      padding:28px 26px;
+      position:relative;
+    }
 
-/* BUTTON */
-.back{
-  display:inline-block;
-  margin-top:30px;
-  padding:12px 25px;
-  background:var(--gold);
-  color:#000;
-  text-decoration:none;
-  font-weight:600;
-  border-radius:6px;
-  transition:.3s;
-}
+    .card-header::after{
+      content:"";
+      position:absolute;
+      right:-40px;
+      top:-40px;
+      width:140px;
+      height:140px;
+      background:radial-gradient(circle, rgba(212,175,55,.28), transparent 65%);
+      border-radius:50%;
+    }
 
-.back:hover{
-  background:#b8923d;
-}
+    .card-header h2{
+      font-size:28px;
+      margin-bottom:8px;
+    }
 
-/* FOOTER */
-footer{
-  text-align:center;
-  padding:30px;
-  color:#aaa;
-  font-size:14px;
-}
-</style>
+    .card-header .sub{
+      color:rgba(255,255,255,.78);
+      line-height:1.7;
+      max-width:750px;
+    }
+
+    .content{
+      padding:28px;
+      display:grid;
+      gap:18px;
+    }
+
+    .section{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:22px;
+      transition:.25s ease;
+    }
+
+    .section:hover{
+      transform:translateY(-2px);
+      box-shadow:0 12px 30px rgba(17,24,39,.07);
+    }
+
+    .section h3{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      font-size:20px;
+      margin-bottom:12px;
+      color:#111827;
+    }
+
+    .icon{
+      width:38px;
+      height:38px;
+      border-radius:12px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(135deg, rgba(212,175,55,.18), rgba(212,175,55,.08));
+      color:var(--gold-dark);
+      font-size:18px;
+      font-weight:700;
+      flex-shrink:0;
+    }
+
+    .section p{
+      color:var(--text);
+      line-height:1.8;
+      font-size:15.8px;
+    }
+
+    ul{
+      margin-top:10px;
+      padding-left:22px;
+    }
+
+    li{
+      margin:8px 0;
+      line-height:1.7;
+      color:var(--text);
+    }
+
+    .contact-box{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:14px;
+      margin-top:14px;
+    }
+
+    .contact-item{
+      background:#f9fafb;
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:16px;
+    }
+
+    .contact-item strong{
+      display:block;
+      margin-bottom:6px;
+      color:#111827;
+    }
+
+    .contact-item a{
+      color:#0f172a;
+      text-decoration:none;
+      font-weight:600;
+      word-break:break-word;
+    }
+
+    .footer{
+      text-align:center;
+      color:rgba(255,255,255,.74);
+      margin-top:18px;
+      font-size:14px;
+    }
+
+    .print-btn{
+      position:fixed;
+      bottom:22px;
+      right:22px;
+      border:none;
+      outline:none;
+      cursor:pointer;
+      padding:14px 18px;
+      border-radius:999px;
+      background:linear-gradient(135deg, var(--gold), #f3d46b);
+      color:#1f2937;
+      font-weight:800;
+      box-shadow:0 14px 28px rgba(0,0,0,.22);
+      transition:.25s ease;
+    }
+
+    .print-btn:hover{
+      transform:translateY(-2px) scale(1.02);
+    }
+
+    .highlight{
+      color:var(--gold-dark);
+      font-weight:700;
+    }
+
+    @keyframes fadeUp{
+      from{opacity:0; transform:translateY(18px);}
+      to{opacity:1; transform:translateY(0);}
+    }
+
+    @keyframes fadeDown{
+      from{opacity:0; transform:translateY(-18px);}
+      to{opacity:1; transform:translateY(0);}
+    }
+
+    @media (max-width:700px){
+      .card-header,
+      .content{
+        padding:20px;
+      }
+      .section{
+        padding:18px;
+      }
+      .print-btn{
+        bottom:16px;
+        right:16px;
+        padding:12px 16px;
+      }
+    }
+
+    @media print{
+      body{
+        background:#fff;
+        padding:0;
+      }
+      .hero,
+      .footer,
+      .print-btn{
+        display:none;
+      }
+      .card{
+        box-shadow:none;
+        border:none;
+      }
+      .card-header{
+        background:#fff;
+        color:#111827;
+        border-bottom:2px solid #ddd;
+      }
+      .card-header .sub{
+        color:#4b5563;
+      }
+    }
+  </style>
 </head>
-
 <body>
+  <div class="container">
 
-<header>
-  <h1>HILAL LUXURY CARS</h1>
-</header>
+    <div class="hero">
+      <div class="badge">Official Privacy Notice</div>
+      <h1>Privacy Policy</h1>
+      <p>
+        Hilal Luxury Cars respects user privacy and is committed to keeping the app simple,
+        transparent, and privacy-friendly.
+      </p>
+    </div>
 
-<div class="container">
-  <h2>Privacy Policy</h2>
+    <div class="card">
+      <div class="card-header">
+        <h2>Privacy Policy - Hilal Luxury Cars</h2>
+        <p class="sub">
+          This app is designed to provide local car rental information and simple on-device tools.
+        </p>
+      </div>
 
-  <p>
-    Hilal Luxury Cars accorde une grande importance à la protection
-    des données personnelles de ses clients.
-  </p>
+      <div class="content">
 
-  <p>
-    Les informations collectées via le site (nom, téléphone, dates de réservation)
-    sont utilisées uniquement pour la gestion des réservations
-    et l’amélioration de nos services.
-  </p>
+        <div class="section">
+          <h3><span class="icon">🏢</span>Business Contact</h3>
+          <div class="contact-box">
+            <div class="contact-item">
+              <strong>Business</strong>
+              Hilal Luxury Cars
+            </div>
+            <div class="contact-item">
+              <strong>Email</strong>
+              <a href="mailto:contact@hilalluxurycars.com">contact@hilalluxurycars.com</a>
+            </div>
+            <div class="contact-item">
+              <strong>Phone</strong>
+              <a href="tel:+212623445235">+212 623-445-235</a>
+            </div>
+            <div class="contact-item">
+              <strong>Address</strong>
+              MAGASIN N 1935 HAY FARAH 3 80000, Agadir (M), Morocco
+            </div>
+          </div>
+        </div>
 
-  <p>
-    Aucune donnée personnelle n’est vendue, partagée ou transmise
-    à des tiers sans le consentement du client.
-  </p>
+        <div class="section">
+          <h3><span class="icon">🔒</span>Data Collection</h3>
+          <p>
+            <span class="highlight">Hilal Luxury Cars does not collect, store, transmit, sell, or share personal data through the app.</span>
+          </p>
+        </div>
 
-  <p>
-    Conformément à la réglementation en vigueur, vous disposez
-    d’un droit d’accès, de modification et de suppression de vos données.
-  </p>
+        <div class="section">
+          <h3><span class="icon">📱</span>Data Stored on Device</h3>
+          <p>
+            The app may store the following information <strong>locally on the user’s device only</strong>:
+          </p>
+          <ul>
+            <li>Saved favorite vehicles</li>
+            <li>Booking note text entered by the user</li>
+            <li>Selected currency preference</li>
+            <li>Last viewed vehicle</li>
+          </ul>
+          <p style="margin-top:10px;">
+            This information is stored only to support app functionality on the device and is not sent to the developer or shared with third parties.
+          </p>
+        </div>
 
-  <a class="back" href="index.html">← Retour au site</a>
-</div>
+        <div class="section">
+          <h3><span class="icon">🛡️</span>Permissions</h3>
+          <p>
+            The app does not request sensitive Android permissions for contacts, location, camera, microphone, phone, SMS, or background access.
+          </p>
+        </div>
 
-<footer>
-  © 2026 Hilal Luxury Cars – Tous droits réservés
-</footer>
+        <div class="section">
+          <h3><span class="icon">↗️</span>External Actions</h3>
+          <p>
+            If the user selects actions such as map or share, the app may open another app available on the device.
+            Any data handled by those external apps is governed by their own privacy policies.
+          </p>
+        </div>
 
+        <div class="section">
+          <h3><span class="icon">👶</span>Children</h3>
+          <p>
+            This app is not directed to children.
+          </p>
+        </div>
+
+        <div class="section">
+          <h3><span class="icon">🗂️</span>Data Retention and Deletion</h3>
+          <p>
+            Locally stored app preferences remain on the device until the user clears app data or uninstalls the app.
+          </p>
+        </div>
+
+        <div class="section">
+          <h3><span class="icon">✏️</span>Changes</h3>
+          <p>
+            This privacy policy may be updated if app functionality changes.
+          </p>
+        </div>
+
+        <div class="section">
+          <h3><span class="icon">📩</span>Contact</h3>
+          <p>For privacy questions, contact:</p>
+          <div class="contact-box">
+            <div class="contact-item">
+              <strong>Email</strong>
+              <a href="mailto:contact@hilalluxurycars.com">contact@hilalluxurycars.com</a>
+            </div>
+            <div class="contact-item">
+              <strong>Phone</strong>
+              <a href="tel:+212623445235">+212 623-445-235</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer">
+      © <span id="year"></span> Hilal Luxury Cars. All rights reserved.
+    </div>
+  </div>
+
+  <button class="print-btn" onclick="window.print()">Print Policy</button>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
